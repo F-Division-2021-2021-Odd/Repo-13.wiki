@@ -1,5 +1,5 @@
 # Conceptual Design and Product Architecture
-## Establishing Functions
+## Establishing Functions:
 |Sl.No|Functions|
 |-----|---------|
 |1|Place the finger|
@@ -7,8 +7,8 @@
 |3|Moniter heart rate|
 |4|Display the heart rate|
 |5|Alert the user after display the heart rate|
-|6|Indicat the medicine availability|
-|7|on/off mechanism|
+|6|Indicate the medicine availability|
+|7|On/off mechanism|
 |8|Hold the medicine|
 |9|Section of medicine|
 |10|Dispense the medicine|
