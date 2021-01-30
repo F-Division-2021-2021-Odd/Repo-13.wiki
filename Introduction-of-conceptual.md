@@ -15,4 +15,8 @@
 |11|Reminder to patient|
 |12|Inidcate the medicine has dispensed|
 |13|Refill the medicine|
+
+
+
+
   
