@@ -16,6 +16,10 @@
 |12|Inidcate the medicine has dispensed|
 |13|Refill the medicine|
 
+### Function Tree
+
+
+![](https://github.com/F-Division-2021-2021-Odd/Repo-13/blob/main/flowchart.png?raw=true)
 
 
 
