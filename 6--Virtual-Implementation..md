@@ -1,5 +1,6 @@
 
-
+## Flow chart of Heart rate monitoring
+![](https://github.com/F-Division-2021-2021-Odd/Repo-13/blob/main/WhatsApp%20Image%202021-03-05%20at%203.38.58%20PM.jpeg?raw=true)
 
 ## Flow chart of Medicine dispensing
 ![](https://github.com/F-Division-2021-2021-Odd/Repo-13/blob/main/WhatsApp%20Image%202021-03-05%20at%203.39.01%20PM.jpeg?raw=true)
