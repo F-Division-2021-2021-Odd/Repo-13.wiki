@@ -17,6 +17,7 @@
 
 
 ## Battery Sizing
+![](https://github.com/F-Division-2021-2021-Odd/Repo-13/blob/main/WhatsApp%20Image%202021-03-05%20at%203.23.15%20PM.jpeg?raw=true)
 
 
 
