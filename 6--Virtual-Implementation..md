@@ -1,4 +1,9 @@
-![](https://github.com/F-Division-2021-2021-Odd/Repo-13/blob/main/WhatsApp%20Image%202021-03-05%20at%203.23.15%20PM.jpeg?raw=true)# Bill of material
+
+
+
+
+
+# Bill of material
 |Sl.no|Part name|Material with which the part is made up of|Specification of part|Quanlity required|Fabrication process if needed|
 |-----|---------|------------------------------------------|---------------------|-----------------|-----------------------------|
 |1|Dc motor|-|12V,3.5rpm|2|-|
