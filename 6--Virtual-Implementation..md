@@ -23,9 +23,9 @@ Circuit diagram of Heart rate monitoring
 |8|Wheel A|Foam sheet|20*20cm(10mm)|2|-|
 |9|Wheel B  |Foam sheet|21*21cm(3mm)|2|-|
 |10|Container|Acrylic sheet|45*45cm(3mm)|6|Laser cutting|
-|11|Nut|steel|| | |
-|12|Bolts|steel | | | |
-|13|L clamp|steel|| |-|
+|11|Nut|steel||30 | -|
+|12|Bolts|steel | |28 | -|
+|13|L clamp|steel||14 |-|
 
 
 ## Battery Sizing
