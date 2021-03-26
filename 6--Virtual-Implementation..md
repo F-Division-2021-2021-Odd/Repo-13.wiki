@@ -38,8 +38,13 @@ Circuit diagram of Heart rate monitoring
 ![](https://github.com/F-Division-2021-2021-Odd/Repo-13/blob/main/BACK%20ONE.png?raw=true)
 
 ## Slope
+![](https://github.com/F-Division-2021-2021-Odd/Repo-13/blob/main/SLOPE.png?raw=true)
 
 ## Dc motor
+
+## Assembly 2
+
+## Complete Assembly
 
 
 
