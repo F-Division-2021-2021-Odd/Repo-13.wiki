@@ -33,6 +33,7 @@ Circuit diagram of Heart rate monitoring
 
 
 ## Motor Sizing
+![](https://github.com/F-Division-2021-2021-Odd/Repo-13/blob/main/motor%20sizing.png?raw=true)
 
 ## Assembly 1
 ![](https://github.com/F-Division-2021-2021-Odd/Repo-13/blob/main/ASSEMBLY%201.png?raw=true)
