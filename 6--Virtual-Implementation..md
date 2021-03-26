@@ -47,6 +47,7 @@ Circuit diagram of Heart rate monitoring
 ![](https://github.com/F-Division-2021-2021-Odd/Repo-13/blob/main/DISPENSE.png?raw=true)
 
 ## Complete Assembly
+![](https://github.com/F-Division-2021-2021-Odd/Repo-13/blob/main/PATIENT.png?raw=true)
 
 
 
